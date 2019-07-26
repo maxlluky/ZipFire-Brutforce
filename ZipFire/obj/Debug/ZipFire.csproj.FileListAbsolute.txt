@@ -1,0 +1,38 @@
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\obj\Debug\ZipFire.csprojAssemblyReference.cache
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\obj\Debug\ZipFire.csproj.CoreCompileInputs.cache
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\bin\Debug\ZipFire.exe.config
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\bin\Debug\ZipFire.exe
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\bin\Debug\ZipFire.pdb
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.pdb
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.xml
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\obj\Debug\ZipFire.csproj.CopyComplete
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\obj\Debug\ZipFire.exe
+C:\Users\Luckert\Desktop\ZipFire\ZipFire\obj\Debug\ZipFire.pdb
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ZipFire.exe.config
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ZipFire.exe
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ZipFire.pdb
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.dll
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.pdb
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.xml
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.csprojAssemblyReference.cache
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.csproj.CoreCompileInputs.cache
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.csproj.CopyComplete
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.exe
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.pdb
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ZipFire.exe.manifest
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\bin\Debug\ZipFire.application
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.TrustInfo.xml
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.exe.manifest
+C:\Users\Luckert\Documents\Dokumente\Berufsschule\SAE\C# Projekte\Lernzweck\ZipFire\ZipFire\obj\Debug\ZipFire.application
+D:\Downloads\ZipFire\ZipFire\ZipFire\obj\Debug\ZipFire.csprojAssemblyReference.cache
+D:\Downloads\ZipFire\ZipFire\ZipFire\obj\Debug\ZipFire.exe
+D:\Downloads\ZipFire\ZipFire\ZipFire\obj\Debug\ZipFire.pdb
+D:\Downloads\ZipFire\ZipFire\ZipFire\bin\Debug\ZipFire.exe.config
+D:\Downloads\ZipFire\ZipFire\ZipFire\bin\Debug\ZipFire.exe
+D:\Downloads\ZipFire\ZipFire\ZipFire\bin\Debug\ZipFire.pdb
+D:\Downloads\ZipFire\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.dll
+D:\Downloads\ZipFire\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.pdb
+D:\Downloads\ZipFire\ZipFire\ZipFire\bin\Debug\ICSharpCode.SharpZipLib.xml
+D:\Downloads\ZipFire\ZipFire\ZipFire\obj\Debug\ZipFire.csproj.CoreCompileInputs.cache
+D:\Downloads\ZipFire\ZipFire\ZipFire\obj\Debug\ZipFire.csproj.CopyComplete
