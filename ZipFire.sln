@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.539
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZipFire", "ZipFire\ZipFire.csproj", "{65B156A1-ACB1-4EAB-9C5A-4376BB65E63A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65B156A1-ACB1-4EAB-9C5A-4376BB65E63A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65B156A1-ACB1-4EAB-9C5A-4376BB65E63A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65B156A1-ACB1-4EAB-9C5A-4376BB65E63A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65B156A1-ACB1-4EAB-9C5A-4376BB65E63A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B12B320E-CF7F-4BE6-B58C-17F93009ADE5}
+	EndGlobalSection
+EndGlobal
