@@ -7,11 +7,10 @@ require the written consent of the respective author or creator.
 * Downloads and copies of this software are for private, non-commercial use only.
 
 # How to use ZipFire
-ZipFire is written in the .NET Framework v4.7.2 (required)
+ZipFire is written in the .NET Framework v4.8 (required)
 
-* Install .NET Framework 4.7.2 ( & Install Visual Studio)
-* Open project or start executable
-* drag & drop the password protected .zip-File in the commandprompt.
-* drag & drop the passwordlist in the commandprompt & press ENTER
+* Open project or start executable (via cmd,Powershell) (old version with drag&drop)
+* Start the programm with args in a console. 
+* Put in the first arg the path to the .zip and use the second arg for the passwordlist
 
 This project is only for demonstration purposes and is not performed to be efficient.
