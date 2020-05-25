@@ -26,4 +26,4 @@ The next generations/versions of the program will be strongly modified for cross
 | Version | Password / Minutes |
 | ------- | ------------------ |
 | >1.0.4  | -                  |
-| 1.0.4   | 1 million /        |
+| 1.0.4   | 500 000 /          |
