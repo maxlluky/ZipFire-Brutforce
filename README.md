@@ -2,7 +2,7 @@
     <img src=ZipFire/spider.ico? alt="ZipFire" title="ZipFire" align="right" height="60" />
 </a>
 
-# ZipFire-Brutforce Copyright
+# ZipFire-Brutforce
 .zip-File Brutforcer written in C#
 
 * This project and its function are under the german copyright.
