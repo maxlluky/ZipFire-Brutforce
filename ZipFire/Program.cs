@@ -23,16 +23,20 @@ namespace ZipFire
 
         static void Main(string[] args)
         {
+            if ((args.Length < 1) || (args.Length > 2))
+            {
+                Console.WriteLine(".zip-Path passlist.txt");
+                return;
+            }
+
             // CONSOLE CONFIG
             Console.Title = "ZipFire";
-            Console.WriteLine("ZipFire Version 1.3 by Marschall. Copyright 2019 \r\n");
+            Console.WriteLine("ZipFire Version 1.4 by Marschall. Copyright 2020 \r\n");
 
             // IN, OUT
-            Console.Write("Path to .zip-File: ");
-            sPATHtoZIP = Console.ReadLine();
+            sPATHtoZIP = args[0];
             
-            Console.Write("Path to Password-File: ");
-            sPATHtoPASS = Console.ReadLine();
+            sPATHtoPASS = args[1];
 
             // ZIP-OBJECT
             ZipFile zip = new ZipFile(sPATHtoZIP);
@@ -51,7 +55,7 @@ namespace ZipFire
                     // FINISH
                     break;
                 }
-                catch (Exception eX)
+                catch (Exception)
                 {
                     // Exception
                     //Console.WriteLine("Error - Wrong Password or wrong settings. Trying next...");
