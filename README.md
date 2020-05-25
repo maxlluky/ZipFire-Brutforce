@@ -10,7 +10,7 @@
 require the written consent of the respective author or creator.
 * Downloads and copies of this software are for private, non-commercial use only.
 
-# How to use ZipFire
+## How to use ZipFire
 ZipFire is written in the .NET Framework v4.8 (required)
 
 * Open project or start executable (via cmd,Powershell) (old version with drag&drop)
@@ -18,3 +18,6 @@ ZipFire is written in the .NET Framework v4.8 (required)
 * Put in the first arg the path to the .zip and use the second arg for the passwordlist
 
 This project is only for demonstration purposes and is not performed to be efficient.
+
+## How we want to improve the program
+The next generations/versions of the program will be strongly modified for cross platform use. We also attach great importance to extreme performance at small application size. We know that performance cannot be achieved like commercial applications. Nevertheless we give our best and try to get everything out. 
