@@ -1,8 +1,11 @@
 ﻿using ICSharpCode.SharpZipLib.Core;
 using ICSharpCode.SharpZipLib.Zip;
 using System;
+using System.Collections.Generic;
+using System.Diagnostics;
 using System.IO;
 using System.Text;
+using System.Threading;
 
 /* Dieses Projekt ist von Marschall.
  * Dieses Projekt und seine Funktion unterliegt dem deutschen Uhrheberrecht.
@@ -20,6 +23,8 @@ namespace ZipFire
         static string sPATHtoZIP;
         static string sPATHtoPASS;
         static string sPATHtoOUT;
+
+        private static bool bRunning = true;
 
         static void Main(string[] args)
         {
@@ -44,8 +49,19 @@ namespace ZipFire
             // OUTPUT-FOLDER
             sPATHtoOUT = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
 
+            Thread stopWatchThread = new Thread(threadMethode);
+            stopWatchThread.Start();
+
+            // LOAD FILE INTO LIST
+            List<string> passList = new List<string>();
+
+            foreach (string item in File.ReadLines(sPATHtoPASS, Encoding.UTF8))
+            {
+                passList.Add(item);
+            }
+
             // CHECK EVERY PASSWORD IN FILE
-            foreach (string line in File.ReadLines(sPATHtoPASS, Encoding.UTF8))
+            foreach (string line in passList)
             {
                 Console.WriteLine("Try to encrypt with: " + line);
                 try
@@ -62,9 +78,26 @@ namespace ZipFire
                 }
             }
 
+
+            bRunning = false;
             Console.WriteLine();
             Console.Write("Process finished. Thank you for using ZipFire :)");
             Console.Read();
+        }
+
+        private static void threadMethode()
+        {
+            // START STOPWATCH
+            Stopwatch stopWatch = new Stopwatch();
+            stopWatch.Start();
+
+            while (bRunning == true)
+            {
+
+            }
+
+            stopWatch.Stop();
+            Console.WriteLine("The process took " + stopWatch.ElapsedMilliseconds.ToString() + " milliseconds");
         }
 
         private static void ExtractZipContent(string FileZipPath, string password, string OutputFolder)
