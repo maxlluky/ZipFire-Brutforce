@@ -11,12 +11,25 @@ require the written consent of the respective author or creator.
 * Downloads and copies of this software are for private, non-commercial use only.
 
 ## How to use ZipFire
-ZipFire is written in the .NET Framework v4.8 (required)
+1. ZipFire is written in the .NET Framework v4.8 (required)
+2. Start the programm with following args with cmd or PowerShell. Arg: .zip-Path passlist.txt. Example:
+````
+.\ZipFire.exe "test.zip" "passList.txt"
+````
+3. The Brutforce process starts automatically. All tried passwords are displayed in the console. As soon as the correct password is found, the program exits and displays the required time. The last password is the correct password. This can look like this:
+````
+ZipFire Version 1.4 by Marschall. Copyright 2020
 
-* Open project or start executable (via cmd,Powershell) (old version with drag&drop)
-* Start the programm with args in a console. 
-* Put in the first arg the path to the .zip and use the second arg for the passwordlist
+Try to encrypt with: hello
+Try to encrypt with: testpasswd
+Try to encrypt with: user123
+Try to encrypt with: minecraftTreeView5
+Try to encrypt with: 1234qwer!
 
+Process finished. Thank you for using ZipFire :) The process took 196 milliseconds
+````
+
+Info: Put in the first arg the path to the .zip and use the second arg for the password-list.
 This project is only for demonstration purposes and is not performed to be efficient.
 
 ## How we want to improve the program
