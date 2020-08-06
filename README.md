@@ -34,6 +34,7 @@ This project is only for demonstration purposes and is not performed to be effic
 
 ## How we want to improve the program
 The next generations/versions of the program will be strongly modified for cross platform use. We also attach great importance to extreme performance at small application size. We know that performance cannot be achieved like commercial applications. Nevertheless we give our best and try to get everything out. 
+Version announcement. The following version 1.5 will receive a performance boost through CPU Profiler enhanced programming, making the tool more suitable for use.
 
 ## Performance results
 | Version | Password / Minutes |
