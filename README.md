@@ -4,6 +4,7 @@
 
 # ZipFire-Brutforce
 .zip-File Brutforcer written in C#
+This project is for demonstration purposes and should not be used for illegal purposes!
 
 * This project and its function are under the german copyright.
 * Reproduction, editing, distribution and any kind of exploitation outside the limits of copyright
