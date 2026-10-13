@@ -1,4 +1,4 @@
-using ICSharpCode.SharpZipLib.Core;
+using ICSharpCode.SharpZipLib.Checksum;
 using ICSharpCode.SharpZipLib.Zip;
 using System;
 using System.Collections.Generic;
@@ -228,8 +228,13 @@ namespace ZipFire
 
         /// <summary>
         /// Verifies a password candidate by decrypting every entry and
-        /// draining it (which, via SharpZipLib, also validates the CRC32/HMAC
-        /// at the end of the stream) without writing anything to disk.
+        /// checking its CRC32 against the value stored in the archive -
+        /// without writing anything to disk. This does NOT rely on SharpZipLib
+        /// throwing for a wrong password: a wrong ZipCrypto password still
+        /// "decrypts" to some byte stream, and for small/stored entries that
+        /// can decompress (or simply copy) without ever raising an exception,
+        /// silently producing garbage. Comparing the CRC32 is the only check
+        /// that actually proves the password was correct.
         /// </summary>
         private static bool TryPassword(string fileZipPath, string password)
         {
@@ -241,6 +246,8 @@ namespace ZipFire
                     file.Password = password;
                 }
 
+                byte[] buffer = new byte[8192];
+
                 foreach (ZipEntry zipEntry in file)
                 {
                     if (!zipEntry.IsFile)
@@ -248,9 +255,19 @@ namespace ZipFire
                         continue;
                     }
 
+                    Crc32 crc = new Crc32();
                     using (Stream zipStream = file.GetInputStream(zipEntry))
                     {
-                        zipStream.CopyTo(Stream.Null);
+                        int read;
+                        while ((read = zipStream.Read(buffer, 0, buffer.Length)) > 0)
+                        {
+                            crc.Update(new ArraySegment<byte>(buffer, 0, read));
+                        }
+                    }
+
+                    if (crc.Value != zipEntry.Crc)
+                    {
+                        return false;
                     }
                 }
 
@@ -282,9 +299,19 @@ namespace ZipFire
             }
         }
 
+        /// <summary>
+        /// Extracts the archive with the given password and verifies every
+        /// entry's CRC32 against the value stored in the archive while doing
+        /// so - the only reliable proof that the password was actually
+        /// correct (SharpZipLib does not always throw for a wrong ZipCrypto
+        /// password; see <see cref="TryPassword"/>). Throws on a CRC mismatch
+        /// and removes whatever it already wrote for this attempt, so a
+        /// failed/wrong-password attempt never leaves partial output behind.
+        /// </summary>
         private static void ExtractZipContent(string FileZipPath, string password, string OutputFolder)
         {
             ZipFile file = null;
+            List<string> writtenFiles = new List<string>();
             try
             {
                 FileStream fs = File.OpenRead(FileZipPath);
@@ -295,6 +322,8 @@ namespace ZipFire
                     file.Password = password;
                 }
 
+                byte[] buffer = new byte[8192];
+
                 foreach (ZipEntry zipEntry in file)
                 {
                     if (!zipEntry.IsFile)
@@ -303,11 +332,6 @@ namespace ZipFire
                     }
 
                     String entryFileName = zipEntry.Name;
-
-                    byte[] buffer = new byte[4096];
-                    Stream zipStream = file.GetInputStream(zipEntry);
-
-
                     String fullZipToPath = Path.Combine(OutputFolder, entryFileName);
                     string directoryName = Path.GetDirectoryName(fullZipToPath);
 
@@ -316,11 +340,33 @@ namespace ZipFire
                         Directory.CreateDirectory(directoryName);
                     }
 
+                    Crc32 crc = new Crc32();
+                    using (Stream zipStream = file.GetInputStream(zipEntry))
                     using (FileStream streamWriter = File.Create(fullZipToPath))
                     {
-                        StreamUtils.Copy(zipStream, streamWriter, buffer);
+                        int read;
+                        while ((read = zipStream.Read(buffer, 0, buffer.Length)) > 0)
+                        {
+                            crc.Update(new ArraySegment<byte>(buffer, 0, read));
+                            streamWriter.Write(buffer, 0, read);
+                        }
+                    }
+
+                    writtenFiles.Add(fullZipToPath);
+
+                    if (crc.Value != zipEntry.Crc)
+                    {
+                        throw new InvalidDataException("CRC32 mismatch for \"" + entryFileName + "\" - wrong password.");
                     }
                 }
+            }
+            catch
+            {
+                foreach (string path in writtenFiles)
+                {
+                    try { File.Delete(path); } catch { /* best effort cleanup */ }
+                }
+                throw;
             }
             finally
             {
