@@ -81,9 +81,6 @@
     <StartupObject>ZipFire.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="ICSharpCode.SharpZipLib, Version=1.1.0.145, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
-      <HintPath>..\packages\SharpZipLib.1.1.0\lib\net45\ICSharpCode.SharpZipLib.dll</HintPath>
-    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -102,19 +99,21 @@
   </ItemGroup>
   <ItemGroup>
     <!--
-      ILGPU is referenced via PackageReference (supported in this legacy-style
-      .csproj since NuGet 4 / VS2017 15.4+) instead of packages.config, so
-      Visual Studio's NuGet restore resolves the right ILGPU build for
-      net48 automatically - no HintPath guessing needed. Just build once with
-      an internet connection (or a local NuGet feed) so restore can run.
+      Both dependencies are referenced via PackageReference (supported in this
+      legacy-style .csproj since NuGet 4 / VS2017 15.4+), so Visual Studio's
+      NuGet restore resolves them automatically - no HintPath/packages.config
+      and no vendored binaries checked into the repo. Just build once with an
+      internet connection (or a local NuGet feed) so restore can run.
     -->
     <PackageReference Include="ILGPU">
       <Version>1.5.1</Version>
     </PackageReference>
+    <PackageReference Include="SharpZipLib">
+      <Version>1.1.0</Version>
+    </PackageReference>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
-    <None Include="packages.config" />
     <None Include="Properties\app.manifest" />
   </ItemGroup>
   <ItemGroup>
