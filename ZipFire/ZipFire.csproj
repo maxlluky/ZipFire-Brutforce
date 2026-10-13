@@ -94,8 +94,23 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="GpuCracker.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ZipCrypto.cs" />
+    <Compile Include="ZipLocalHeaderInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <!--
+      ILGPU is referenced via PackageReference (supported in this legacy-style
+      .csproj since NuGet 4 / VS2017 15.4+) instead of packages.config, so
+      Visual Studio's NuGet restore resolves the right ILGPU build for
+      net48 automatically - no HintPath guessing needed. Just build once with
+      an internet connection (or a local NuGet feed) so restore can run.
+    -->
+    <PackageReference Include="ILGPU">
+      <Version>1.5.1</Version>
+    </PackageReference>
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
