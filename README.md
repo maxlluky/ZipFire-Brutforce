@@ -44,7 +44,7 @@ already cover the same GPUs with far less implementation risk.
 | 1.6 (GPU, ZipCrypto) | Millions — limited by wordlist read speed / GPU, not the cipher check |
 
 ## Copyright
-© Marschall, 2019. Subject to German copyright law — reproduction, editing, distribution or any use
+© MaxlLuky, 2019. Subject to German copyright law — reproduction, editing, distribution or any use
 beyond that law requires the author's written consent. Downloads/copies are for private,
 non-commercial use only. Third-party content is credited where used; report any infringement and it
 will be removed.
